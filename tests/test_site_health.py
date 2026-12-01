@@ -126,7 +126,7 @@ def _sig(title="Tiêu đề hợp lệ cho trang này", desc="Mô tả hợp l�
 
 def test_undefined_placeholder_in_tags_is_flagged():
     sig = _sig(title="undefined", desc="undefined", h1="undefined")
-    flags = audit_advisory_seo(sig, "khoahoc.erx.vn")
+    flags = audit_advisory_seo(sig, "erx.vn")
     assert any(f.startswith("UNDEFINED_PLACEHOLDER") and "title" in f and "h1" in f for f in flags)
 
 

@@ -190,30 +190,6 @@
         "base.vn"
       ],
       "gsc_property": "sc-domain:erx.vn"
-    },
-    {
-      "id": "khoahoc",
-      "name": "ERX E-Learning Academy (khoahoc.erx.vn)",
-      "domain": "khoahoc.erx.vn",
-      "base_url": "https://khoahoc.erx.vn/",
-      "sitemap_url": "https://khoahoc.erx.vn/sitemap.xml",
-      "robots_url": "https://khoahoc.erx.vn/robots.txt",
-      "github_repo": null,
-      "local_repo_candidates": [],
-      "primary_target_urls": [
-        "https://khoahoc.erx.vn/"
-      ],
-      "seed_keywords": [
-        "khóa học phân tích dữ liệu chuỗi cung ứng",
-        "khóa học excel 365 nâng cao cho doanh nghiệp",
-        "đào tạo mua hàng thực chiến hands on procurement"
-      ],
-      "competitor_domains": [
-        "gitiho.com",
-        "vilas.edu.vn",
-        "datapot.edu.vn"
-      ],
-      "gsc_property": "sc-domain:erx.vn"
     }
   ]
 }

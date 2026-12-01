@@ -1,12 +1,11 @@
 # AGENTS.md — Operational Playbook for MUSE Server Agent
 
-This repository (`erx-seo-autonomous-agent`) is a self-contained **24/7 Autonomous SEO Loop Engine** for the entire `*.erx.vn` ecosystem:
+This repository (`erx-seo-autonomous-agent`) is a self-contained **24/7 Autonomous SEO Loop Engine** for the active `*.erx.vn` platforms:
 1. `https://erx.vn` (Main Portal & Technical Blog)
 2. `https://community.erx.vn` (Supply Chain, Procurement & AI Forum — repo: `romantci2710/scm-com`)
 3. `https://project-management.erx.vn` (AI Project Gantt Planner PMBOK 8 — repo: `romantci2710/Gantt-Planner3.4.3`)
 4. `https://doc-translate.erx.vn` (AI PDF & LaTeX Translator — repo: `romantci2710/Translator_Machine`)
 5. `https://doc-builder.erx.vn` (AI Contract, Report & Legal Audit — repo: `romantci2710/build_document`)
-6. `https://khoahoc.erx.vn` (ERX E-Learning Academy)
 
 ---
 
@@ -16,7 +15,7 @@ This repository (`erx-seo-autonomous-agent`) is a self-contained **24/7 Autonomo
 Every day at `07:00 AM`, `muse_seo_daemon.py` executes `run_daily_keyword_seo_cycle()`:
 1. **Online Keyword Harvesting:** Queries live **Google Suggest / Autocomplete Vietnam** (`hl=vi&gl=vn`) with functional seeds and hot modifiers (`miễn phí`, `online`, `bằng ai`, `2026`, `phần mềm`, `công cụ`, `hướng dẫn`, `mẫu`) + **Google Trends Vietnam RSS** (`geo=VN`).
 2. **Competitor SERP Evaluation & Opportunity Scoring (`0–100`):**
-   - Crawls live pages on our 6 platforms and compares them against Top-3 organic competitors (`1office.vn`, `base.vn`, `smallpdf.com`, `ilovepdf.com`, `supawork.ai`, `luathoangan.vn`, `vilas.edu.vn`, `datapot.edu.vn`, etc.).
+   - Crawls live pages on our 5 configured platforms and compares them against Top-3 organic competitors (`1office.vn`, `base.vn`, `smallpdf.com`, `ilovepdf.com`, `supawork.ai`, `luathoangan.vn`, `vilas.edu.vn`, `datapot.edu.vn`, etc.).
    - Scores every keyword by **Search Intent (35 pts)** + **Platform Coverage Gap (35 pts)** + **SERP Outranking Feasibility (30 pts)**.
    - Filters out keywords already optimized within the last 14 days (`state/seo_state.json`).
    - With Search Console credentials, keywords with proven demand (>= 50 real impressions) are ranked ahead of heuristic-only ones, and queries that already rank 4-20 become candidates pointing at the page that ranks.
@@ -27,7 +26,7 @@ Every day at `07:00 AM`, `muse_seo_daemon.py` executes `run_daily_keyword_seo_cy
 
 ### Loop 2: Continuous `15-Minute` Platform Content & Tag Watcher
 Every `15 minutes` (`900 seconds`), `muse_seo_daemon.py` executes `run_platform_watcher_cycle()`:
-1. Fetches `sitemap.xml` across all 6 platforms + `/api/community/topics` on `community.erx.vn`.
+1. Fetches `sitemap.xml` across all 5 configured platforms + `/api/community/topics` on `community.erx.vn`.
 2. Computes a SHA-256 fingerprint of each page's `<title>`, `<meta name="description">`, `<link rel="canonical">`, `<h1>`, `<h2>`, `<table>` count, `application/ld+json` schemas, and inline base64 PNG weight.
 3. Detects:
    - **`NEW_URL`:** Newly published blog articles, forum topics, or landing pages.

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
 ERX Ecosystem — Weekly Automated SEO Auditor & Monitor
-Monitors all 5 ERX domains across the 3 Google Search Console properties:
+Monitors all 5 active ERX domains across the 5 Google Search Console properties:
   1. https://erx.vn/
-  2. https://khoahoc.erx.vn/
-  3. https://doc-translate.erx.vn/
+  2. https://doc-translate.erx.vn/
+  3. https://doc-builder.erx.vn/
   4. https://community.erx.vn/
   5. https://project-management.erx.vn/
 
@@ -49,14 +49,6 @@ SITES = [
         "robots_url": "https://erx.vn/robots.txt",
         "sitemap_url": "https://erx.vn/sitemap.xml",
         "expect_canonical": True,
-    },
-    {
-        "name": "khoahoc.erx.vn (Hoola LMS)",
-        "gsc_property": "sc-domain:erx.vn",
-        "base_url": "https://khoahoc.erx.vn/",
-        "robots_url": "https://khoahoc.erx.vn/robots.txt",
-        "sitemap_url": "https://khoahoc.erx.vn/sitemap.xml",
-        "expect_canonical": False,  # Meteor/Vue SPA sets meta via client runtime
     },
     {
         "name": "doc-translate.erx.vn (AI PDF Translator)",
@@ -385,14 +377,14 @@ def write_reports(report: dict[str, Any]) -> tuple[Path, Path]:
     lines = [
         f"# Báo cáo Giám sát SEO Định kỳ Hệ sinh thái ERX ({report['generated_at']})",
         "",
-        "## 1. Trạng thái Sức khỏe 6 Website (5 Google Search Console Properties)",
+        f"## 1. Trạng thái Sức khỏe {len(report['sites'])} Website",
         "",
         "| Website | HTTP | Phản hồi | Dung lượng HTML | Canonical | Robots.txt | Sitemap URLs | Trạng thái |",
         "|---|---:|---:|---:|---|---|---:|---|",
     ]
     for s in report["sites"]:
         status_badge = "✅ OK" if not s["issues"] else "⚠️ " + "; ".join(s["issues"])
-        canon_badge = "✅" if s["canonical"] else ("➖ SPA" if "khoahoc" in s["base_url"] else "❌")
+        canon_badge = "✅" if s["canonical"] else "❌"
         rob_badge = "✅" if s["robots_ok"] else ("➖" if s["robots_ok"] is None else "❌")
         sm_count = str(s["sitemap_url_count"]) if s["sitemap_url_count"] is not None else "➖"
         lines.append(

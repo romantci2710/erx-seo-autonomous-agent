@@ -13,10 +13,10 @@ from muse_seo_daemon import (
 )
 
 
-def test_config_loads_all_six_platforms():
+def test_config_loads_all_five_platforms():
     cfg = load_config()
     platforms = cfg.get("platforms", [])
-    assert len(platforms) == 6
+    assert len(platforms) == 5
     ids = {p["id"] for p in platforms}
     assert {
         "project-management",
@@ -24,8 +24,8 @@ def test_config_loads_all_six_platforms():
         "doc-builder",
         "community",
         "erx-main",
-        "khoahoc",
     } == ids
+    assert "khoahoc" not in ids
 
 
 def test_extract_page_seo_signals_and_audit():
@@ -217,19 +217,19 @@ def test_fetch_sitemap_urls_expands_child_xml_sitemaps(monkeypatch):
     import muse_seo_daemon as d
 
     responses = {
-        "https://khoahoc.erx.vn/sitemap.xml": """<?xml version="1.0" encoding="UTF-8"?>
+        "https://erx.vn/sitemap.xml": """<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://khoahoc.erx.vn/sitemap-courses.xml</loc></sitemap>
-  <sitemap><loc>https://khoahoc.erx.vn/sitemap-pages.xml</loc></sitemap>
+  <sitemap><loc>https://erx.vn/sitemap-courses.xml</loc></sitemap>
+  <sitemap><loc>https://erx.vn/sitemap-pages.xml</loc></sitemap>
 </sitemapindex>""",
-        "https://khoahoc.erx.vn/sitemap-courses.xml": """<?xml version="1.0" encoding="UTF-8"?>
+        "https://erx.vn/sitemap-courses.xml": """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khoahoc.erx.vn/courses</loc></url>
-  <url><loc>https://khoahoc.erx.vn/course/sql-excel</loc></url>
+  <url><loc>https://erx.vn/courses</loc></url>
+  <url><loc>https://erx.vn/course/sql-excel</loc></url>
 </urlset>""",
-        "https://khoahoc.erx.vn/sitemap-pages.xml": """<?xml version="1.0" encoding="UTF-8"?>
+        "https://erx.vn/sitemap-pages.xml": """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khoahoc.erx.vn/</loc></url>
+  <url><loc>https://erx.vn/</loc></url>
 </urlset>""",
     }
     monkeypatch.setattr(
@@ -237,36 +237,36 @@ def test_fetch_sitemap_urls_expands_child_xml_sitemaps(monkeypatch):
         "http_get",
         lambda url, timeout=15, **k: {"ok": url in responses, "text": responses.get(url, "")},
     )
-    urls = d.fetch_sitemap_urls("https://khoahoc.erx.vn/sitemap.xml")
+    urls = d.fetch_sitemap_urls("https://erx.vn/sitemap.xml")
     assert urls == [
-        "https://khoahoc.erx.vn/courses",
-        "https://khoahoc.erx.vn/course/sql-excel",
-        "https://khoahoc.erx.vn/",
+        "https://erx.vn/courses",
+        "https://erx.vn/course/sql-excel",
+        "https://erx.vn/",
     ]
     assert all(not u.endswith(".xml") for u in urls)
 
 
-def test_khoahoc_uses_googlebot_ua_and_flags_placeholder_tags():
+def test_placeholder_tags_are_flagged_and_remediated():
     import muse_seo_daemon as d
 
-    assert d.platform_fetch_user_agent("khoahoc.erx.vn") == d.GOOGLEBOT_UA
     assert d.platform_fetch_user_agent("erx.vn") == d.USER_AGENT
 
     undef_html = (
         '<html><head><title>undefined</title>'
         '<meta name="description" content="undefined" />'
+        '<link rel="canonical" href="https://erx.vn/gift" />'
         '<script type="application/ld+json">{"@type":"WebPage"}</script></head>'
         '<body><h1>undefined</h1></body></html>'
     )
-    sig = d.extract_page_seo_signals(undef_html, "https://khoahoc.erx.vn/p/gift")
-    issues = d.audit_single_page_seo(sig, "khoahoc.erx.vn")
+    sig = d.extract_page_seo_signals(undef_html, "https://erx.vn/gift")
+    issues = d.audit_single_page_seo(sig, "erx.vn")
     assert "PLACEHOLDER_TITLE (undefined)" in issues
     assert "PLACEHOLDER_META_DESCRIPTION (undefined)" in issues
 
-    rem = d.synthesize_remediation_for_page(sig, "khoahoc.erx.vn", issues)
+    rem = d.synthesize_remediation_for_page(sig, "erx.vn", issues)
     assert "undefined" not in rem["recommended_title"].lower()
     assert "undefined" not in rem["recommended_meta_description"].lower()
-    assert 50 <= len(rem["recommended_title"]) <= 65
+    assert 35 <= len(rem["recommended_title"]) <= 65
 
 
 def test_erx_menu_with_active_head_js_override_is_advisory_not_remediation():

@@ -5,11 +5,11 @@ MUSE Autonomous SEO Daemon & Closed-Loop Engine (v2.0)
 ======================================================
 Designed for 24/7 autonomous operation on a server (MUSE Agent / Linux / Docker / systemd).
 
-Implements two tightly integrated autonomous loops across all 6 ERX platforms:
+Implements two tightly integrated autonomous loops across the active ERX platforms:
   1. DAILY 07:00 AM HOT KEYWORD SEO CYCLE (`run_daily_keyword_seo_cycle`):
      - Discovers hot & trending keywords online via Google Suggest Vietnam + Google Trends VN RSS
        + live platform content seeds across `erx.vn`, `community.erx.vn`, `project-management.erx.vn`,
-       `doc-translate.erx.vn`, `doc-builder.erx.vn`, and `khoahoc.erx.vn`.
+       `doc-translate.erx.vn`, and `doc-builder.erx.vn`.
      - Evaluates and scores each keyword (0-100) by Search Intent, Platform Coverage Gap,
        and Top-3 Google SERP Competitor Benchmarks (word count, H1/H2/H3, tables, JSON-LD).
      - Selects the top unoptimized keywords per platform and automatically executes SEO upgrades
@@ -17,7 +17,7 @@ Implements two tightly integrated autonomous loops across all 6 ERX platforms:
        warms SSR caches, and pings IndexNow).
 
   2. CONTINUOUS PLATFORM CONTENT & TAG WATCHER (`run_platform_watcher_cycle`):
-     - Watches all 6 platforms' `sitemap.xml` and API feeds (`/api/community/topics`) every 15 minutes.
+     - Watches configured platforms' `sitemap.xml` and API feeds (`/api/community/topics`) every 15 minutes.
      - Detects newly published articles/topics (`NEW_URL`), modified SEO tags (`TAG_MODIFIED`),
        or SEO regressions (`SEO_DEFECT`: empty/short meta description, ALL-CAPS title, missing canonical,
        heavy base64 PNGs, or un-warmed `.html` attachment topics).
@@ -88,10 +88,7 @@ GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/b
 
 
 def platform_fetch_user_agent(domain: str) -> str:
-    """khoahoc.erx.vn (Hoola LMS) serves a UA-gated prerender only to Googlebot; check_site_health
-    separately compares USER_AGENT vs GOOGLEBOT_UA so UA_CONTENT_MISMATCH stays flagged."""
-    if domain == "khoahoc.erx.vn":
-        return GOOGLEBOT_UA
+    """Return the User-Agent used to fetch pages for a configured platform."""
     return USER_AGENT
 
 
@@ -582,18 +579,6 @@ COMPETITOR_BENCHMARK_URLS: dict[str, list[dict[str, str]]] = {
             "domain": "base.vn",
             "url": "https://base.vn/blog/quan-ly-du-an-bang-excel/",
             "title": "So sánh quản lý dự án bằng Excel và phần mềm chuyên dụng",
-        },
-    ],
-    "khoahoc": [
-        {
-            "domain": "vilas.edu.vn",
-            "url": "https://vilas.edu.vn/khoa-hoc-quan-tri-mua-hang-procurement.html",
-            "title": "Khóa học Quản trị Mua hàng (Procurement Management) Thực chiến",
-        },
-        {
-            "domain": "datapot.edu.vn",
-            "url": "https://datapot.edu.vn/khoa-hoc-power-bi/",
-            "title": "Khóa học phân tích dữ liệu Power BI & SQL thực chiến cho doanh nghiệp",
         },
     ],
 }
@@ -1464,9 +1449,7 @@ def audit_single_page_seo(sig: dict[str, Any], domain: str) -> list[str]:
         if not has_valid_js_desc:
             issues.append("DUPLICATE_TITLE_AS_META_DESCRIPTION")
 
-    # Hoola LMS (khoahoc.erx.vn) omits <link rel="canonical"> across all SPA prerender templates;
-    # report that platform template omission in advisory rather than duplicating across every page.
-    if domain != "khoahoc.erx.vn" and not canon:
+    if not canon:
         issues.append("MISSING_CANONICAL")
 
     if sig.get("jsonld_count", 0) == 0:
@@ -1636,8 +1619,6 @@ def audit_advisory_seo(sig: dict[str, Any], domain: str) -> list[str]:
         advisories.append("SSR_META_USES_HEAD_JS_FALLBACK")
     if len(desc) > 165:
         advisories.append(f"LONG_META_DESCRIPTION ({len(desc)} chars)")
-    if domain == "khoahoc.erx.vn" and not sig.get("canonical"):
-        advisories.append("MISSING_CANONICAL")
 
     h1_raw = sig.get("h1_raw_count")
     if h1_raw is not None:
@@ -1674,23 +1655,6 @@ def _humanize_slug_title(url: str, domain: str) -> str:
 def synthesize_remediation_for_page(sig: dict[str, Any], domain: str, issues: list[str]) -> dict[str, Any]:
     """Generates immediate auto-fix metadata for a new or degraded page."""
     url = sig.get("url", "")
-    if domain == "khoahoc.erx.vn" and url:
-        try:
-            from build_khoahoc_seo_upgrader import lookup_khoahoc_curated_seo
-
-            curated = lookup_khoahoc_curated_seo(url)
-            if curated:
-                return {
-                    "target_url": url,
-                    "domain": domain,
-                    "detected_issues": issues,
-                    "recommended_title": curated["title"],
-                    "recommended_meta_description": fit_meta_description(curated["meta_desc"]),
-                    "recommended_canonical": sig.get("canonical") or url,
-                }
-        except Exception:
-            pass
-
     cand_titles = [
         sig.get("title", ""),
         sig.get("h1", [""])[0] if sig.get("h1") else "",
@@ -1746,7 +1710,7 @@ def watch_community_api_topics() -> list[dict[str, Any]]:
 
 def run_platform_watcher_cycle(config: dict[str, Any], force_site_health: bool = False) -> dict[str, Any]:
     """
-    Scans all 6 platforms for:
+    Scans configured platforms for:
       - Newly published pages/articles/topics (`NEW_URL`)
       - Modified SEO tags (`TAG_MODIFIED`)
       - SEO tag defects (`SEO_DEFECT`)
@@ -1964,7 +1928,7 @@ def write_watcher_report_md(path: Path, summary: dict[str, Any]) -> None:
         f"- **Chủ đề `community.erx.vn` mới đã tự động trích xuất HTML & làm ấm SSR:** `{summary['new_community_topics_warmed']}`",
         f"- **Lệnh tự động tối ưu lại thẻ SEO (`Auto-Remediation`):** `{summary['remediations_triggered_count']}`",
         "",
-        "## 1. Trạng thái Sitemap & Độ phủ trên 6 Nền tảng",
+        f"## 1. Trạng thái Sitemap & Độ phủ trên {len(summary.get('platforms_checked', []))} Nền tảng",
         "",
         "| Nền tảng | Tên miền | Tổng URL trong Sitemap | Số URL kiểm tra sâu mỗi vòng |",
         "| :--- | :--- | :---: | :---: |",

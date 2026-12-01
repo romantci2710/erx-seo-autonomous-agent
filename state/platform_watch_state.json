@@ -1,5 +1,5 @@
 {
-  "last_watch_run": "2026-11-21T12:28:46.976875+07:00",
+  "last_watch_run": "2026-12-01T10:41:14.180091+07:00",
   "url_registry": {
     "https://project-management.erx.vn/": {
       "platform_id": "project-management",
@@ -12,7 +12,7 @@
       "fingerprint": "f814d642b0d425f1",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/phan-mem-quan-ly-du-an": {
       "platform_id": "project-management",
@@ -25,7 +25,7 @@
       "fingerprint": "dc84be7a7678a2bf",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/so-do-gantt-online": {
       "platform_id": "project-management",
@@ -74,7 +74,7 @@
       "fingerprint": "9aa12109799481fe",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/quan-ly-chi-phi-evm": {
       "platform_id": "project-management",
@@ -87,7 +87,7 @@
       "fingerprint": "3dece0f169b4066b",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/tai-lieu-pmbok-8": {
       "platform_id": "project-management",
@@ -100,7 +100,7 @@
       "fingerprint": "2a6bbc561cd3ebad",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/so-sanh-ms-project-excel": {
       "platform_id": "project-management",
@@ -113,7 +113,7 @@
       "fingerprint": "008a5f5e47c45d5d",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://project-management.erx.vn/cau-hoi-thuong-gap": {
       "platform_id": "project-management",
@@ -126,7 +126,7 @@
       "fingerprint": "e042eb11fa210621",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:18.773561+07:00"
+      "last_checked": "2026-12-01T10:40:46.633474+07:00"
     },
     "https://doc-translate.erx.vn/": {
       "platform_id": "doc-translate",
@@ -139,7 +139,7 @@
       "fingerprint": "736fd7d5b12dd5e4",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.174570+07:00"
     },
     "https://doc-translate.erx.vn/dich-pdf-giu-nguyen-dinh-dang": {
       "platform_id": "doc-translate",
@@ -152,7 +152,7 @@
       "fingerprint": "6b430892a6fa3265",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.174570+07:00"
     },
     "https://doc-translate.erx.vn/dich-tai-lieu-khoa-hoc-cong-thuc-toan": {
       "platform_id": "doc-translate",
@@ -165,7 +165,7 @@
       "fingerprint": "6d687287ca3f8aac",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/huong-dan-dich-pdf-bang-ai": {
       "platform_id": "doc-translate",
@@ -178,7 +178,7 @@
       "fingerprint": "5a4b994d2a9067bd",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/faq": {
       "platform_id": "doc-translate",
@@ -191,7 +191,7 @@
       "fingerprint": "ed4e2320346a5a8f",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/about": {
       "platform_id": "doc-translate",
@@ -204,7 +204,7 @@
       "fingerprint": "a8adc7f0097cf365",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/pricing": {
       "platform_id": "doc-translate",
@@ -217,7 +217,7 @@
       "fingerprint": "d99c553b9d63aca2",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/contact": {
       "platform_id": "doc-translate",
@@ -230,7 +230,7 @@
       "fingerprint": "78825c2301f6115a",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/terms": {
       "platform_id": "doc-translate",
@@ -243,7 +243,7 @@
       "fingerprint": "6189f965d9d8b83b",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-translate.erx.vn/privacy": {
       "platform_id": "doc-translate",
@@ -256,7 +256,7 @@
       "fingerprint": "9fcfb8b4312df55e",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:22.095672+07:00"
+      "last_checked": "2026-12-01T10:40:50.175572+07:00"
     },
     "https://doc-builder.erx.vn/": {
       "platform_id": "doc-builder",
@@ -271,7 +271,7 @@
       "advisories": [
         "LONG_META_DESCRIPTION (174 chars)"
       ],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/soan-thao-hop-dong-bang-ai": {
       "platform_id": "doc-builder",
@@ -284,7 +284,7 @@
       "fingerprint": "45e9ce684f5cb9bd",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/tao-bao-cao-chuyen-nghiep": {
       "platform_id": "doc-builder",
@@ -297,7 +297,7 @@
       "fingerprint": "4067c4d2ceab61a0",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/kiem-toan-van-ban-phap-ly": {
       "platform_id": "doc-builder",
@@ -310,7 +310,7 @@
       "fingerprint": "af9b1b92b2fd4ef7",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/templates": {
       "platform_id": "doc-builder",
@@ -347,7 +347,7 @@
       "fingerprint": "5d05c10cfc4133b2",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/audit-quy-trinh": {
       "platform_id": "doc-builder",
@@ -360,7 +360,7 @@
       "fingerprint": "6c92090d7a41e6dd",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/thu-vien-mau": {
       "platform_id": "doc-builder",
@@ -373,7 +373,7 @@
       "fingerprint": "01ee6b81aab0ebd6",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/huong-dan": {
       "platform_id": "doc-builder",
@@ -386,7 +386,7 @@
       "fingerprint": "45bb205a5001f0a4",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://doc-builder.erx.vn/cau-hoi-thuong-gap": {
       "platform_id": "doc-builder",
@@ -399,14 +399,14 @@
       "fingerprint": "675a20072ca33185",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:25.856578+07:00"
+      "last_checked": "2026-12-01T10:40:53.951202+07:00"
     },
     "https://community.erx.vn/forum": {
       "platform_id": "community",
       "title": "Diễn đàn Chuỗi cung ứng & Logistics — Supply Chain Community",
       "meta_description": "Khám phá các chuyên mục thảo luận về Quản trị Chuỗi cung ứng (SCM), Mua hàng, tiêu chí đánh giá nhà cung cấp mới, Hoạch định S&OP, Kho vận, Logistics & AI tại Việt Nam.",
       "canonical": "https://community.erx.vn/forum/",
-      "word_count": 348,
+      "word_count": 358,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "b994d0f48456d4be",
@@ -414,7 +414,7 @@
       "advisories": [
         "LONG_META_DESCRIPTION (168 chars)"
       ],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/": {
       "platform_id": "community",
@@ -427,14 +427,14 @@
       "fingerprint": "3c9790b44f16feb0",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/": {
       "platform_id": "community",
       "title": "Diễn đàn Chuỗi cung ứng & Logistics — Supply Chain Community",
       "meta_description": "Khám phá các chuyên mục thảo luận về Quản trị Chuỗi cung ứng (SCM), Mua hàng, tiêu chí đánh giá nhà cung cấp mới, Hoạch định S&OP, Kho vận, Logistics & AI tại Việt Nam.",
       "canonical": "https://community.erx.vn/forum/",
-      "word_count": 348,
+      "word_count": 358,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "b994d0f48456d4be",
@@ -442,14 +442,14 @@
       "advisories": [
         "LONG_META_DESCRIPTION (168 chars)"
       ],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/tuyen-dung/": {
       "platform_id": "community",
       "title": "Tuyển dụng Chuỗi cung ứng & Logistics — Supply Chain Community",
       "meta_description": "Cổng thông tin tuyển dụng chuyên ngành Chuỗi cung ứng (Supply Chain), Mua hàng (Procurement), Kế hoạch (S&OP/Demand Planning), Kho vận, Logistics và Xuất nhập khẩu từ các doanh nghiệp xác thực KYB.",
       "canonical": "https://community.erx.vn/tuyen-dung/",
-      "word_count": 430,
+      "word_count": 461,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "cb87755f010d1dc1",
@@ -457,7 +457,7 @@
       "advisories": [
         "LONG_META_DESCRIPTION (197 chars)"
       ],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/khoa-hoc/": {
       "platform_id": "community",
@@ -472,7 +472,7 @@
       "advisories": [
         "LONG_META_DESCRIPTION (181 chars)"
       ],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/antigravity-25": {
       "platform_id": "community",
@@ -485,7 +485,7 @@
       "fingerprint": "516a1650519ce7f6",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/muse_ai-30": {
       "platform_id": "community",
@@ -498,7 +498,7 @@
       "fingerprint": "1b36853334dac939",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/review_ai-29": {
       "platform_id": "community",
@@ -511,7 +511,7 @@
       "fingerprint": "9485ef77a24dd642",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/html_dashboard-27": {
       "platform_id": "community",
@@ -550,33 +550,33 @@
       "fingerprint": "0206dc4016d2a626",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/ai-10": {
       "platform_id": "community",
       "title": "Trí tuệ Nhân tạo Ứng dụng (AI & Agents) — Diễn đàn Công nghệ ERX",
       "meta_description": "Diễn đàn Trí tuệ Nhân tạo (AI) ứng dụng cho Doanh nghiệp & Chuỗi cung ứng: AI Agents, Microsoft Copilot, Claude, Gemini, Vibe Coding và tự động hoá quy trình.",
       "canonical": "https://community.erx.vn/forum/ai-10",
-      "word_count": 1379,
+      "word_count": 1370,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "5eb797a4ce8db546",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/hotnews-28": {
       "platform_id": "community",
       "title": "Tin tức Công nghệ AI & Chuỗi cung ứng Toàn cầu (Hot News) — ERX",
       "meta_description": "Cập nhật nhanh các tin tức nóng (Hot News) và báo cáo chiến lược toàn cầu về Trí tuệ Nhân tạo (OpenAI, Anthropic Claude, Microsoft, Google, Meta) và Supply Chain.",
       "canonical": "https://community.erx.vn/forum/hotnews-28",
-      "word_count": 460,
+      "word_count": 450,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "b5e5b2a4e98e8dfa",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/vibe_coding-18": {
       "platform_id": "community",
@@ -589,7 +589,7 @@
       "fingerprint": "59f601d723120003",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/foundation-20": {
       "platform_id": "community",
@@ -602,7 +602,7 @@
       "fingerprint": "9e665aa0cb1d4bcf",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/github_repo-19": {
       "platform_id": "community",
@@ -615,7 +615,7 @@
       "fingerprint": "b9aa3b3c1c62f4c7",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/ai_for_works-11": {
       "platform_id": "community",
@@ -628,7 +628,7 @@
       "fingerprint": "bc89d9a91b528207",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/microsoft-13": {
       "platform_id": "community",
@@ -641,7 +641,7 @@
       "fingerprint": "9881da9c4ddac825",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/copilot-14": {
       "platform_id": "community",
@@ -654,7 +654,7 @@
       "fingerprint": "0d0b0307fd20fd3d",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/microsoft_studio-17": {
       "platform_id": "community",
@@ -667,20 +667,20 @@
       "fingerprint": "724001b7365ba5aa",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/google-15": {
       "platform_id": "community",
       "title": "Hệ sinh thái Google AI, Gemini & Antigravity IDE — Diễn đàn ERX",
       "meta_description": "Thảo luận về các công cụ AI của Google dành cho doanh nghiệp và lập trình viên: Google Gemini, NotebookLM, Google Workspace AI và môi trường Antigravity IDE.",
       "canonical": "https://community.erx.vn/forum/google-15",
-      "word_count": 394,
+      "word_count": 457,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "3ed9b7c52f5dbe4c",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-16T08:55:55.955853+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/tuyen-dung/pmc-specialist-senior-specialist-material-control-3": {
       "platform_id": "community",
@@ -705,7 +705,7 @@
       "fingerprint": "c5ab4321bb3b6044",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/7": {
       "platform_id": "community",
@@ -718,7 +718,7 @@
       "fingerprint": "c205b6252395853f",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/6": {
       "platform_id": "community",
@@ -731,7 +731,7 @@
       "fingerprint": "e78b39d9dbc243df",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/5": {
       "platform_id": "community",
@@ -744,20 +744,20 @@
       "fingerprint": "5756846b365c4f38",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/4": {
       "platform_id": "community",
       "title": "Công ty Cổ Phần Kỹ Thuật Tự Động Song… — Doanh nghiệp SCM ERX",
       "meta_description": "Công ty Cổ Phần Kỹ Thuật Tự Động Song Nguyên (110/32/5 Tô Hiệu, Phường Phú Thạnh, TP Hồ Chí Minh): Về Song Nguyên Được thành lập năm 2006, Song Nguyên có hơn 19…",
       "canonical": "https://community.erx.vn/doanh-nghiep/4",
-      "word_count": 468,
+      "word_count": 449,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
-      "fingerprint": "012658bf7a0f7384",
+      "fingerprint": "40d649f19f776685",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/3": {
       "platform_id": "community",
@@ -770,7 +770,7 @@
       "fingerprint": "975a2d74894823f2",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/2": {
       "platform_id": "community",
@@ -783,20 +783,20 @@
       "fingerprint": "5fceb1f68f3edcb5",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/doanh-nghiep/1": {
       "platform_id": "community",
       "title": "CÔNG TY TNHH ERX VIỆT NAM — Hồ sơ Doanh nghiệp & Đối tác SCM ERX",
       "meta_description": "CÔNG TY TNHH ERX VIỆT NAM (46/4 Nguyễn Cửu Vân, Phường Gia Định, TP Hồ Chí Minh): Trung tâm đào tạo thực chiến quản trị doanh nghiệp Đối tác doanh nghiệp xác…",
       "canonical": "https://community.erx.vn/doanh-nghiep/1",
-      "word_count": 356,
+      "word_count": 331,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
-      "fingerprint": "f149c256a574ab8c",
+      "fingerprint": "416aa1645af1c3ad",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/36": {
       "platform_id": "community",
@@ -809,7 +809,7 @@
       "fingerprint": "23c7e483ee2e157b",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/14": {
       "platform_id": "community",
@@ -822,7 +822,7 @@
       "fingerprint": "0aad779b7f85df52",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/8": {
       "platform_id": "community",
@@ -835,7 +835,7 @@
       "fingerprint": "d45acdd304f1d31b",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/6": {
       "platform_id": "community",
@@ -848,7 +848,7 @@
       "fingerprint": "213fec245e2b374c",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/2": {
       "platform_id": "community",
@@ -861,20 +861,20 @@
       "fingerprint": "79bdb25be75cbeb0",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/thanh-vien/1": {
       "platform_id": "community",
       "title": "Minh Ngọc - ERX Vietnam — Hồ sơ Thành viên Cộng đồng SCM ERX",
-      "meta_description": "Hồ sơ chuyên môn của Minh Ngọc - ERX Vietnam trên Cộng đồng Chuỗi cung ứng (Supply Chain Community ERX) với 45 chủ đề thảo luận tiêu biểu: Cách copy files &…",
+      "meta_description": "Hồ sơ chuyên môn của Minh Ngọc - ERX Vietnam trên Cộng đồng Chuỗi cung ứng (Supply Chain Community ERX) với 47 chủ đề thảo luận tiêu biểu: Khảo sát danh sách…",
       "canonical": "https://community.erx.vn/thanh-vien/1",
-      "word_count": 1223,
+      "word_count": 1204,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
-      "fingerprint": "d2c6e8a62a6341b7",
+      "fingerprint": "4e7cb1ae72a641d3",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://erx.vn/": {
       "platform_id": "erx-main",
@@ -891,7 +891,7 @@
         "EMPTY_H1",
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/power-bi.html": {
       "platform_id": "erx-main",
@@ -907,7 +907,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (13/13)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/sql-in-excel.html": {
       "platform_id": "erx-main",
@@ -924,7 +924,7 @@
         "LONG_META_DESCRIPTION (166 chars)",
         "IMAGES_MISSING_DIMENSIONS (19/19)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/supply-chain-management.html": {
       "platform_id": "erx-main",
@@ -941,7 +941,7 @@
         "LONG_META_DESCRIPTION (167 chars)",
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/procurement-management.html": {
       "platform_id": "erx-main",
@@ -958,7 +958,7 @@
         "LONG_META_DESCRIPTION (171 chars)",
         "IMAGES_MISSING_DIMENSIONS (23/23)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/project-management.html": {
       "platform_id": "erx-main",
@@ -975,7 +975,7 @@
         "LONG_META_DESCRIPTION (169 chars)",
         "IMAGES_MISSING_DIMENSIONS (16/16)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/dao-tao-doanh-nghiep.html": {
       "platform_id": "erx-main",
@@ -992,7 +992,7 @@
         "LONG_META_DESCRIPTION (170 chars)",
         "IMAGES_MISSING_DIMENSIONS (12/12)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/hoi-thao.html": {
       "platform_id": "erx-main",
@@ -1008,7 +1008,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (23/23)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/kien-thuc.html": {
       "platform_id": "erx-main",
@@ -1024,7 +1024,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (32/32)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/mau-file-quan-ly-excel.html": {
       "platform_id": "erx-main",
@@ -1040,7 +1040,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (11/11)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/excel-functions.html": {
       "platform_id": "erx-main",
@@ -1056,7 +1056,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (8/8)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/excel-function.html": {
       "platform_id": "erx-main",
@@ -1072,7 +1072,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (34/34)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/excel-vba.html": {
       "platform_id": "erx-main",
@@ -1088,7 +1088,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/dashboard-automated-report.html": {
       "platform_id": "erx-main",
@@ -1104,7 +1104,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/excel-365.html": {
       "platform_id": "erx-main",
@@ -1120,7 +1120,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/logistics-management.html": {
       "platform_id": "erx-main",
@@ -1137,7 +1137,7 @@
         "LONG_META_DESCRIPTION (172 chars)",
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613318+07:00"
+      "last_checked": "2026-12-01T10:41:13.891881+07:00"
     },
     "https://erx.vn/planning-management.html": {
       "platform_id": "erx-main",
@@ -1154,7 +1154,7 @@
         "LONG_META_DESCRIPTION (169 chars)",
         "IMAGES_MISSING_DIMENSIONS (8/8)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/warehouse-management.html": {
       "platform_id": "erx-main",
@@ -1171,7 +1171,7 @@
         "LONG_META_DESCRIPTION (168 chars)",
         "IMAGES_MISSING_DIMENSIONS (6/6)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/python-for-supply-chain.html": {
       "platform_id": "erx-main",
@@ -1188,7 +1188,7 @@
         "LONG_META_DESCRIPTION (166 chars)",
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/cuoc-thi-supply-chain-data-analysis-challenge.html": {
       "platform_id": "erx-main",
@@ -1204,7 +1204,7 @@
         "LONG_META_DESCRIPTION (166 chars)",
         "IMAGES_MISSING_DIMENSIONS (5/5)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/phan-mem.html": {
       "platform_id": "erx-main",
@@ -1220,7 +1220,7 @@
         "SSR_META_USES_HEAD_JS_FALLBACK",
         "IMAGES_MISSING_DIMENSIONS (7/7)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/hanh-vi-cua-nguoi-mua-hang-cong-nghiep-phan-1-7123203445.html": {
       "platform_id": "erx-main",
@@ -1235,7 +1235,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (12/12)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/thay-doi-cach-ban-thuyet-phuc-nguoi-khac-7122926210.html": {
       "platform_id": "erx-main",
@@ -1250,7 +1250,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (10/10)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/su-dung-thu-vien-pandas-de-kham-pha-du-lieu-7122438204.html": {
       "platform_id": "erx-main",
@@ -1265,7 +1265,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (21/21)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/gioi-thieu-phan-mem-toi-uu-hoa-tuyen-duong-7122425785.html": {
       "platform_id": "erx-main",
@@ -1280,7 +1280,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (24/24)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/hs-code-nhung-thu-ma-chung-ta-can-phai-biet-7122293947.html": {
       "platform_id": "erx-main",
@@ -1295,7 +1295,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (11/11)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/truy-van-so-km-giua-2-dia-diem-bat-ky-bang-ma-tran-vuong-7122103947.html": {
       "platform_id": "erx-main",
@@ -1310,7 +1310,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (13/13)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/tinh-quang-duong-van-chuyen-bang-ham-api-cua-google-map-7122096748.html": {
       "platform_id": "erx-main",
@@ -1325,7 +1325,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (10/17)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/gioi-thieu-google-colab-7122518308.html": {
       "platform_id": "erx-main",
@@ -1340,7 +1340,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (27/27)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/ham-groupby-trong-pandas-cong-dung-va-cach-dung-7122491878.html": {
       "platform_id": "erx-main",
@@ -1355,7 +1355,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (19/19)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/procurement-specialist-direct-material-raw-materials-energy-goods-7123986505.html": {
       "platform_id": "erx-main",
@@ -1371,7 +1371,7 @@
         "LONG_META_DESCRIPTION (171 chars)",
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/lead-logistics-process-specialist-7123976602.html": {
       "platform_id": "erx-main",
@@ -1387,7 +1387,7 @@
         "LONG_META_DESCRIPTION (166 chars)",
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/supply-chain-manager-7123968182.html": {
       "platform_id": "erx-main",
@@ -1402,7 +1402,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/tuyen-dung-tro-ly-kinh-doanh-t6-2024-7123946893.html": {
       "platform_id": "erx-main",
@@ -1417,7 +1417,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/deputy-purchasing-and-logistics-team-leader-7123956328.html": {
       "platform_id": "erx-main",
@@ -1433,7 +1433,7 @@
         "LONG_META_DESCRIPTION (180 chars)",
         "IMAGES_MISSING_DIMENSIONS (14/14)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://erx.vn/layout-theo-quy-tac-abc-trong-cau-hinh-he-thong-kho-hang-7124011913.html": {
       "platform_id": "erx-main",
@@ -1448,26 +1448,7 @@
       "advisories": [
         "IMAGES_MISSING_DIMENSIONS (12/18)"
       ],
-      "last_checked": "2026-11-21T12:28:43.613825+07:00"
-    },
-    "https://khoahoc.erx.vn/": {
-      "platform_id": "khoahoc",
-      "title": "ERX E-Learning | Khóa học Phân tích Dữ liệu, Excel, Power BI, SQL & Supply Chain",
-      "meta_description": "Hệ thống đào tạo trực tuyến thực chiến của ERX Việt Nam: Khóa học Excel từ A-Z, Excel 365, VBA, Power Query, Power BI, Python và Quản trị Chuỗi cung ứng (Supply Chain).",
-      "canonical": "",
-      "word_count": 733,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "fcd4d706edb1384f",
-      "issues": [],
-      "advisories": [
-        "LONG_TITLE (80 chars)",
-        "LONG_META_DESCRIPTION (168 chars)",
-        "MISSING_CANONICAL",
-        "EMPTY_H1",
-        "IMAGES_MISSING_DIMENSIONS (15/15)"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
+      "last_checked": "2026-12-01T10:41:13.892390+07:00"
     },
     "https://community.erx.vn/forum/procurement-2": {
       "platform_id": "community",
@@ -1480,20 +1461,20 @@
       "fingerprint": "67dab41faf5bc697",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/forum/supply-chain-21": {
       "platform_id": "community",
       "title": "Quản trị Chuỗi cung ứng Toàn diện (Supply Chain) — Diễn đàn ERX",
       "meta_description": "Diễn đàn Quản trị Chuỗi cung ứng (Supply Chain Management) tại Việt Nam: chiến lược mạng lưới, tồn kho, logistics, mua hàng, chứng chỉ quốc tế CSCM/CPIM/CSCP.",
       "canonical": "https://community.erx.vn/forum/supply-chain-21",
-      "word_count": 1141,
+      "word_count": 1134,
       "jsonld_count": 1,
       "png_base64_kb": 0.0,
       "fingerprint": "ce96b2adf216470a",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     },
     "https://community.erx.vn/thanh-vien/147": {
       "platform_id": "community",
@@ -1506,428 +1487,7 @@
       "fingerprint": "d22c584bc613eb62",
       "issues": [],
       "advisories": [],
-      "last_checked": "2026-11-21T12:28:29.176454+07:00"
-    },
-    "https://khoahoc.erx.vn/course/python-for-supply-chain": {
-      "platform_id": "khoahoc",
-      "title": "Python cho Chuỗi cung ứng (Supply Chain) Thực chiến | ERX",
-      "meta_description": "Khóa học Python cho Supply Chain thực chiến tại ERX: xử lý dữ liệu lớn bằng Pandas, tự động hóa báo cáo tồn kho, dự báo nhu cầu và tối ưu hóa vận hành.",
-      "canonical": "",
-      "word_count": 1063,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "150a1ac971dd59f1",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/python-crash-course": {
-      "platform_id": "khoahoc",
-      "title": "Python cơ bản thực chiến cho Phân tích dữ liệu mới bắt đầu",
-      "meta_description": "Khóa học Python cơ bản miễn phí cho người mới bắt đầu tại ERX: nắm vững cú pháp, cấu trúc dữ liệu, hàm xử lý bảng biểu và nền tảng phân tích dữ liệu.",
-      "canonical": "",
-      "word_count": 288,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "0ca31b95124dc142",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/master-power-query": {
-      "platform_id": "khoahoc",
-      "title": "Master Power Query: Tự động hóa làm sạch & gộp dữ liệu | ERX",
-      "meta_description": "Làm chủ Power Query trong Excel & Power BI: tự động kết nối nhiều file/folder, chuẩn hóa bảng tính lộn xộn và làm mới báo cáo quản trị chỉ với 1 cú nhấp.",
-      "canonical": "",
-      "word_count": 1362,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "307fd12378c123da",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/lam-quen-voi-power-query-trong-excel": {
-      "platform_id": "khoahoc",
-      "title": "Làm quen Power Query trong Excel: Chuẩn hóa dữ liệu tự động",
-      "meta_description": "Khóa học nhập môn Power Query trong Microsoft Excel miễn phí từ ERX: hướng dẫn gộp file, tách cột, Unpivot và tự động hóa quy trình làm sạch dữ liệu.",
-      "canonical": "",
-      "word_count": 172,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "5727663f0709a13b",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/finance-bi-mastery-bctc-powerbi": {
-      "platform_id": "khoahoc",
-      "title": "Finance BI Mastery: Báo cáo tài chính trên Power BI | ERX",
-      "meta_description": "Xây dựng hệ thống Báo cáo tài chính (P&L, Balance Sheet, Cash Flow) tự động trên Power BI: thiết kế Data Model chuẩn, DAX tài chính và phân tích biến động.",
-      "canonical": "",
-      "word_count": 996,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "3cd00e142ab630cb",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/import-xay-dung-data-model-dashboard-bctc-power-bi": {
-      "platform_id": "khoahoc",
-      "title": "Xây dựng Data Model & Dashboard Báo cáo tài chính Power BI",
-      "meta_description": "Hướng dẫn thực hành Import dữ liệu, thiết kế Star Schema Data Model và trực quan hóa Dashboard Báo cáo tài chính chuyên nghiệp trên Microsoft Power BI.",
-      "canonical": "",
-      "word_count": 210,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "ee3790c204e9c014",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/data-analyst-learning-path": {
-      "platform_id": "khoahoc",
-      "title": "Lộ trình Data Analyst thực chiến: Excel, SQL, Power BI | ERX",
-      "meta_description": "Lộ trình đào tạo Phân tích dữ liệu (Data Analyst) toàn diện tại ERX Việt Nam: kết hợp Excel 365, Power Query, SQL, Power BI DAX và Python cho doanh nghiệp.",
-      "canonical": "",
-      "word_count": 75,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "b162b92f492fb90d",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/master-excel-from-a-to-z": {
-      "platform_id": "khoahoc",
-      "title": "Master Excel từ A đến Z: Hàm tra cứu, Pivot & Báo cáo | ERX",
-      "meta_description": "Làm chủ Microsoft Excel từ nền tảng đến chuyên sâu: hệ thống hàm tính toán, dò tìm nâng cao, PivotTable và thiết kế Dashboard báo cáo quản trị tự động.",
-      "canonical": "",
-      "word_count": 1281,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "112d1cdee7cafe88",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/master-excel-365": {
-      "platform_id": "khoahoc",
-      "title": "Master Excel 365: Hàm mảng động XLOOKUP, FILTER, LAMBDA | ERX",
-      "meta_description": "Bứt phá hiệu suất với các hàm mảng động thế hệ mới trên Excel 365 (XLOOKUP, FILTER, SORT, UNIQUE, LET, LAMBDA, GROUPBY) tự động hóa bảng tính doanh nghiệp.",
-      "canonical": "",
-      "word_count": 581,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "df3f34ca140d271b",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/master-vba": {
-      "platform_id": "khoahoc",
-      "title": "Master Excel VBA: Tự động hóa báo cáo, UserForm & SQL | ERX",
-      "meta_description": "Khóa học lập trình VBA trong Excel thực chiến: tự động hóa xử lý file hàng loạt, kết nối SQL qua ADODB, gửi email Outlook và xây dựng ứng dụng UserForm.",
-      "canonical": "",
-      "word_count": 1661,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "a5567f7e87321250",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/fast-track-to-power-bi": {
-      "platform_id": "khoahoc",
-      "title": "Fast Track to Power BI: Thiết kế Dashboard & DAX nhanh | ERX",
-      "meta_description": "Khóa học Power BI tăng tốc cho người đi làm: chuẩn hóa dữ liệu với Power Query, xây dựng Data Model, viết hàm DAX cốt lõi và xuất bản Dashboard quản trị.",
-      "canonical": "",
-      "word_count": 2127,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "99f1a2820f249848",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.667543+07:00"
-    },
-    "https://khoahoc.erx.vn/course/master-new-excel-365-function": {
-      "platform_id": "khoahoc",
-      "title": "Làm chủ hệ thống hàm mới trên Microsoft Excel 365 | ERX",
-      "meta_description": "Thực hành chuyên sâu nhóm hàm mảng động và xử lý văn bản mới trên Excel 365 (TEXTSPLIT, VSTACK, HSTACK, CHOOSECOLS, WRAPROWS) giải quyết bài toán thực tế.",
-      "canonical": "",
-      "word_count": 1948,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "9d062fab6e5fae4b",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/course/khoa-hoc-chuyen-vien-mua-hang-hands-on-procurement": {
-      "platform_id": "khoahoc",
-      "title": "Khóa học Chuyên viên Mua hàng thực chiến (Procurement) | ERX",
-      "meta_description": "Đào tạo nghiệp vụ Mua hàng B2B (Hands-on Procurement) thực chiến: tìm nguồn cung, chấm điểm nhà cung cấp, phân tích chi phí TCO, đàm phán và quản lý hợp đồng.",
-      "canonical": "",
-      "word_count": 95,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "ca4eac4cc6b17811",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/course/how-to-become-a-procurement-manager": {
-      "platform_id": "khoahoc",
-      "title": "How to Become a Procurement Manager — Quản trị Mua hàng | ERX",
-      "meta_description": "Chương trình phát triển năng lực Quản lý Mua sắm (Procurement Manager): chiến lược Category Management, Strategic Sourcing, quản trị rủi ro và tối ưu Saving.",
-      "canonical": "",
-      "word_count": 100,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "c36af21f3ba9a3fe",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/course/operation-research-show-case-day-04": {
-      "platform_id": "khoahoc",
-      "title": "Operations Research Showcase Day 04: Tối ưu hóa chuỗi cung ứng",
-      "meta_description": "Chuyên đề Operations Research ứng dụng trong Chuỗi cung ứng & Logistics: mô hình quy hoạch tuyến tính, bài toán phân bổ nguồn lực và tối ưu chi phí vận tải.",
-      "canonical": "",
-      "word_count": 100,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "b2940c40f91e33c9",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/giang-vien": {
-      "platform_id": "khoahoc",
-      "title": "Đội ngũ Giảng viên Chuyên gia Phân tích Dữ liệu & SCM | ERX",
-      "meta_description": "Đội ngũ giảng viên thực chiến tại ERX E-Learning: các chuyên gia quản lý dữ liệu, tài chính và chuỗi cung ứng giàu kinh nghiệm tại tập đoàn đa quốc gia.",
-      "canonical": "",
-      "word_count": 56,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "b237e963ef5ce2b5",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/chinh-sach-bao-mat": {
-      "platform_id": "khoahoc",
-      "title": "Chính sách bảo mật thông tin học viên — Học viện ERX Việt Nam",
-      "meta_description": "Quy định thu thập, lưu trữ và bảo mật thông tin cá nhân của học viên khi đăng ký và tham gia các khóa học trực tuyến trên nền tảng khoahoc.erx.vn của ERX.",
-      "canonical": "",
-      "word_count": 60,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "49910ad5cc46b029",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/dieu-khoan-dich-vu": {
-      "platform_id": "khoahoc",
-      "title": "Điều khoản dịch vụ & Quy chế sử dụng nền tảng ERX E-Learning",
-      "meta_description": "Điều khoản dịch vụ, quyền lợi và trách nhiệm của học viên khi truy cập tài liệu, video bài giảng và hệ thống thực hành trực tuyến tại học viện khoahoc.erx.vn.",
-      "canonical": "",
-      "word_count": 56,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "44b94f58b18c2d19",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/quy-dinh-ve-thanh-toan": {
-      "platform_id": "khoahoc",
-      "title": "Quy định thanh toán học phí & Kích hoạt khóa học | ERX Academy",
-      "meta_description": "Hướng dẫn các phương thức thanh toán học phí chuyển khoản, xuất hóa đơn doanh nghiệp và quy trình kích hoạt tài khoản học trực tuyến tự động tại ERX Việt Nam.",
-      "canonical": "",
-      "word_count": 57,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "c17e3d7e343d121e",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/tro-giup": {
-      "platform_id": "khoahoc",
-      "title": "Trung tâm Trợ giúp & Hướng dẫn học trực tuyến | ERX E-Learning",
-      "meta_description": "Giải đáp câu hỏi thường gặp, hướng dẫn đăng nhập, tải file bài tập Excel/Power BI và kênh hỗ trợ kỹ thuật trực tiếp cho học viên trên hệ thống khoahoc.erx.vn.",
-      "canonical": "",
-      "word_count": 54,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "f651a16d5f8e6582",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/trang-chu": {
-      "platform_id": "khoahoc",
-      "title": "Giới thiệu hệ thống đào tạo trực tuyến thực chiến ERX Academy",
-      "meta_description": "Tổng quan nền tảng học trực tuyến ERX E-Learning: lộ trình học tập cá nhân hóa về Excel 365, Power BI, SQL, Python và Quản trị Chuỗi cung ứng thực chiến.",
-      "canonical": "",
-      "word_count": 834,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "afb8a44ef9081fed",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL",
-        "IMAGES_MISSING_DIMENSIONS (38/38)"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/gift": {
-      "platform_id": "khoahoc",
-      "title": "Quà tặng Tài liệu & Khóa học miễn phí từ Học viện ERX Việt Nam",
-      "meta_description": "Nhận bộ quà tặng biểu mẫu Excel quản trị, tài liệu hướng dẫn Power BI, SQL và các khóa học nền tảng miễn phí dành riêng cho cộng đồng học viên ERX Việt Nam.",
-      "canonical": "",
-      "word_count": 63,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "a86d2a74c3a2b0be",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/landingpage": {
-      "platform_id": "khoahoc",
-      "title": "Chương trình Đào tạo Phân tích Dữ liệu & Chuỗi cung ứng | ERX",
-      "meta_description": "Đăng ký lộ trình nâng cao năng lực Phân tích dữ liệu kinh doanh và Quản trị chuỗi cung ứng thực chiến cùng đội ngũ chuyên gia tại Học viện ERX Việt Nam.",
-      "canonical": "",
-      "word_count": 58,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "5e7a49e11ed47e9f",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/workshop": {
-      "platform_id": "khoahoc",
-      "title": "Chuỗi Workshop Thực chiến Data Analytics & Supply Chain | ERX",
-      "meta_description": "Tổng hợp lịch sự kiện và tài liệu chuỗi Workshop trực tuyến chuyên sâu về Excel 365, Power Query, Power BI, Python và Tối ưu hóa Chuỗi cung ứng tại ERX.",
-      "canonical": "",
-      "word_count": 50,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "67b961bb35966ec7",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/p/operations-research-showcase-day-02": {
-      "platform_id": "khoahoc",
-      "title": "Workshop Operations Research Showcase Day 02: Tối ưu vận hành",
-      "meta_description": "Tài liệu và video Workshop Operations Research Showcase Day 02 tại ERX: giải quyết bài toán tối ưu hóa kế hoạch sản xuất, tồn kho và mạng lưới phân phối.",
-      "canonical": "",
-      "word_count": 51,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "fe5735e6f94a17e1",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/instructor/hoang-trung": {
-      "platform_id": "khoahoc",
-      "title": "Giảng viên Hoàng Trung — Chuyên gia Data Analytics & BI | ERX",
-      "meta_description": "Giảng viên Hoàng Trung tại ERX E-Learning: chuyên gia đào tạo thực chiến Excel 365, Power Query, Power BI và xây dựng hệ thống báo cáo quản trị doanh nghiệp.",
-      "canonical": "",
-      "word_count": 59,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "79b3467271d35f56",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/instructor/nguyen-minh-ngoc": {
-      "platform_id": "khoahoc",
-      "title": "Giảng viên Nguyễn Minh Ngọc — Chuyên gia Supply Chain & Data",
-      "meta_description": "Giảng viên Nguyễn Minh Ngọc tại ERX Việt Nam: chuyên gia Quản trị Chuỗi cung ứng, Mua sắm chiến lược (Procurement), tối ưu hóa vận hành và phân tích dữ liệu.",
-      "canonical": "",
-      "word_count": 60,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "667dafacbd856440",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
-    },
-    "https://khoahoc.erx.vn/instructor/giang-vien-operation-research": {
-      "platform_id": "khoahoc",
-      "title": "Đội ngũ Giảng viên Operations Research & Tối ưu hóa | ERX",
-      "meta_description": "Nhóm chuyên gia giảng dạy Operations Research tại ERX Việt Nam: ứng dụng mô hình toán tối ưu và Python giải quyết bài toán Logistics, kho vận và sản xuất.",
-      "canonical": "",
-      "word_count": 59,
-      "jsonld_count": 1,
-      "png_base64_kb": 0.0,
-      "fingerprint": "972a38decadcad75",
-      "issues": [],
-      "advisories": [
-        "MISSING_CANONICAL"
-      ],
-      "last_checked": "2026-11-21T12:28:46.668044+07:00"
+      "last_checked": "2026-12-01T10:40:57.241104+07:00"
     },
     "https://community.erx.vn/forum/apps_scripts-31": {
       "platform_id": "community",
@@ -1941,40 +1501,56 @@
       "issues": [],
       "advisories": [],
       "last_checked": "2026-11-21T12:28:29.176454+07:00"
+    },
+    "https://community.erx.vn/forum/event-32": {
+      "platform_id": "community",
+      "title": "Chuyên mục Event — Diễn đàn Chuỗi cung ứng & AI ERX",
+      "meta_description": "Tổng hợp các chủ đề thảo luận, tài liệu và kinh nghiệm thực chiến trong chuyên mục Event trên Diễn đàn Cộng đồng Chuỗi cung ứng, Mua hàng, Kho vận, Phân tích dữ…",
+      "canonical": "https://community.erx.vn/forum/event-32",
+      "word_count": 299,
+      "jsonld_count": 1,
+      "png_base64_kb": 0.0,
+      "fingerprint": "36aa403055b94302",
+      "issues": [],
+      "advisories": [],
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
+    },
+    "https://community.erx.vn/forum/chat-chit-33": {
+      "platform_id": "community",
+      "title": "Chuyên mục Giao lưu - gặp gỡ — Diễn đàn Chuỗi cung ứng & AI ERX",
+      "meta_description": "Tổng hợp các chủ đề thảo luận, tài liệu và kinh nghiệm thực chiến trong chuyên mục Giao lưu - gặp gỡ trên Diễn đàn Cộng đồng Chuỗi cung ứng, Mua hàng, Kho vận…",
+      "canonical": "https://community.erx.vn/forum/chat-chit-33",
+      "word_count": 282,
+      "jsonld_count": 1,
+      "png_base64_kb": 0.0,
+      "fingerprint": "e94e69814750b5f6",
+      "issues": [],
+      "advisories": [],
+      "last_checked": "2026-12-01T10:40:57.240104+07:00"
     }
   },
   "community_topics_seen": [],
   "site_health": {
     "project-management": {
-      "checked_at": "2026-11-21T12:28:18.398374+07:00",
+      "checked_at": "2026-12-01T10:40:46.270190+07:00",
       "flags": []
     },
     "doc-translate": {
-      "checked_at": "2026-11-21T12:28:21.375784+07:00",
+      "checked_at": "2026-12-01T10:40:49.462094+07:00",
       "flags": []
     },
     "doc-builder": {
-      "checked_at": "2026-11-21T12:28:25.117327+07:00",
+      "checked_at": "2026-12-01T10:40:53.257570+07:00",
       "flags": []
     },
     "community": {
-      "checked_at": "2026-11-21T12:28:27.307239+07:00",
+      "checked_at": "2026-12-01T10:40:55.524747+07:00",
       "flags": []
     },
     "erx-main": {
-      "checked_at": "2026-11-21T12:28:33.708700+07:00",
+      "checked_at": "2026-12-01T10:41:01.425688+07:00",
       "flags": [
         "HTML_NOT_COMPRESSED (967 KB)"
-      ]
-    },
-    "khoahoc": {
-      "checked_at": "2026-11-21T12:28:45.319155+07:00",
-      "flags": [
-        "MALFORMED_HSTS",
-        "MISSING_NOSNIFF",
-        "MISSING_REFERRER_POLICY",
-        "SOFT_404",
-        "UA_CONTENT_MISMATCH"
       ]
     }
   }

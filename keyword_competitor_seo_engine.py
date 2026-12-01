@@ -7,7 +7,7 @@ ERX Ecosystem — Repo-to-Keyword Discovery, SERP Competitor Intelligence & SEO 
      - doc-translate.erx.vn      (D:\\GIT\\PDFMathTranslate-3)
      - doc-builder.erx.vn        (D:\\GIT\\Build document)
      - community.erx.vn          (D:\\GIT\\Supply_chain_community)
-     - erx.vn & khoahoc.erx.vn   (D:\\GIT\\Excel 365, Spend analysis AI, Planning tool, Bidding Management)
+     - erx.vn                     (D:\\GIT\\Excel 365, Spend analysis AI, Planning tool, Bidding Management)
 2. Expands seed keywords via live Google Vietnam Autocomplete (suggestqueries.google.com, hl=vi, gl=vn).
 3. Queries live Vietnam organic SERP results to identify our current rank and the Top organic competitors.
 4. Crawls the Top 3 ranking competitor pages per keyword to extract:
@@ -352,7 +352,7 @@ REPO_CONFIGS: list[dict[str, Any]] = [
             r"D:\GIT\Planning tool",
             r"D:\GIT\Bidding Management",
         ],
-        "label": "erx.vn & khoahoc.erx.vn (Đào tạo SCM, Power BI, SQL & Excel 365)",
+        "label": "erx.vn (Đào tạo SCM, Power BI, SQL & Excel 365)",
         "seed_keywords": [
             "hàm vstack trong excel",
             "hàm xlookup trong excel",
