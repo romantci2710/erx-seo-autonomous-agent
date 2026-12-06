@@ -662,7 +662,7 @@ HEAD_SEO_AND_SCHEMA_SCRIPT = f"""
 
   // 2. Replace broken lowercase JSON-LD (@type: "article" / "website") with valid Schema.org Graph
   function injectValidSchema() {{
-    // Fix EMPTY_H1 on homepage logo H1 and missing img dimensions
+    // Fix EMPTY_H1 on homepage logo H1 without mutating <img> dimensions (which breaks logos without height:auto)
     var h1s = document.querySelectorAll('h1');
     for (var h = 0; h < h1s.length; h++) {{
       if (!(h1s[h].textContent || '').trim()) {{
@@ -671,11 +671,6 @@ HEAD_SEO_AND_SCHEMA_SCRIPT = f"""
         sr.textContent = 'ERX Việt Nam — Đào tạo Phân tích Dữ liệu & Quản lý Chuỗi Cung ứng Thực chiến';
         h1s[h].appendChild(sr);
       }}
-    }}
-    var imgs = document.querySelectorAll('img:not([width]):not([height])');
-    for (var im = 0; im < imgs.length; im++) {{
-      imgs[im].setAttribute('width', String(imgs[im].naturalWidth || 320));
-      imgs[im].setAttribute('height', String(imgs[im].naturalHeight || 180));
     }}
 
     var oldScripts = document.querySelectorAll('script[type="application/ld+json"]');

@@ -78,6 +78,8 @@ def test_head_script_handles_noindex_and_lien_he0():
     head = _head_script()
     assert "danh-sach-ua-thich" in head and "noindex" in head
     assert '"lien-he0"' in head
+    assert "img:not([width]):not([height])" not in head
+    assert "setAttribute('width'" not in head
 
 
 def test_gsc_low_ctr_articles_have_valid_seo_and_sitemap_entries():
